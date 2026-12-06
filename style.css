@@ -46,8 +46,14 @@ header h1 {
   margin: 20px;
 }
 
-.title-box h1 ,.title-box h4 {
+.title-box h1 {
   margin: 0;
+  line-height: 1.2;
+}
+
+.title-box h4 {
+  margin: 5px 0 0;
+  line-height: 1.2;
 }
 
 /* Menu bar */
