@@ -29,6 +29,23 @@ header {
   background-position: 0 0, 20px 20px;
   text-align: center;
   padding: 1px;
+  display:flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.side {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.side img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border: none;
+  border-radius: 0;
 }
 
 header h1 {
@@ -101,7 +118,7 @@ img {
   width: 192px;
   height: 192px;
   object-fit: cover;
-  border: 5px solid #f5a2a2;
+  border: 5px solid #805841;
   border-radius: 10px;
 }
 
@@ -118,4 +135,79 @@ footer {
   background-repeat: repeat-x;
   background-size: auto 54px;
   margin-top: 0px;
+}
+
+.socials {
+  width: 192px;
+  margin: 12px 0;
+}
+
+.socials a {
+  display: block;
+  background-color: #ffd8d8;
+  color: #805841;
+  border: 3px double #805841;
+  border-radius: 20px;
+  padding: 8px;
+  margin-bottom: 8px;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Parisienne", cursive;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.socials-title {
+  font-family: "Parisienne", cursive;
+  font-size: 20px;
+  font-weight: bold;
+  color: #805841;
+  margin-bottom: 8px;
+}
+
+.socials a:hover {
+  background-color: #805841;
+  color: #fffcdd;
+}
+
+.photo-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+ .deco-row {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.deco-row img {
+  width: 55px;
+  height: auto;
+  border: none;
+  border-radius: 0;
+  margin: 0 10px;
+}
+
+header {
+  position: relative;
+}
+
+.header-sticker {
+  position: absolute;
+  width: 100px;
+  height: auto;
+  border: none;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.sticker {
+  position: absolute;
+  height: auto;
+  border: none;
+  border-radius: 0;
 }
