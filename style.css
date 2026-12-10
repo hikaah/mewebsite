@@ -234,3 +234,16 @@ body {
   top: 800px;
   width: 220px;
 }
+
+@media (max-width: 800px) {
+  .side-col,
+  .photostrip,
+  .photostrip-right,
+  .floaty {
+    display: none;
+  }
+}
+
+html {
+  overflow-x: hidden;
+}
